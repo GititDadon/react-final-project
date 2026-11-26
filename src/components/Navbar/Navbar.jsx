@@ -7,6 +7,18 @@ import styles from './Navbar.module.css'
  * @param {(screen: string) => void} props.onNavigate - call it with the screen to show ("home" / "create")
  */
 export default function Navbar({ onNavigate }) {
-  // TODO: a <nav> with the site name and two buttons: "Home" and "Create Story"
-  return null
+  return (
+    <nav className={styles.navbar}>
+      <h1 className={styles.logo}>NEWS.</h1>
+      <div className={styles.links}>
+        <button onClick={()=>onNavigate('home')}>
+          Home
+        </button>
+          <button onClick={()=>onNavigate('create')}>
+          Create Story
+        </button>
+
+      </div>
+    </nav>
+  )
 }

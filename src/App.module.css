@@ -1,1 +1,19 @@
-/* Styles of App - design it here */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 24px;
+  flex: 1;
+}
+
+@media (max-width: 600px) {
+  .main {
+    padding: 12px;
+  }
+}
